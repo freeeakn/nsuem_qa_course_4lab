@@ -1,0 +1,29 @@
+{
+  "name": "server",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch server.ts",
+    "start": "bun server.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage",
+    "lint": "bunx biome lint ./",
+    "format": "bunx biome format ./ --write"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@vitest/coverage-istanbul": "^4.0.15",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "hono": "^4.11.0",
+    "istanbul-lib-coverage": "^3.2.2",
+    "vitest": "^4.0.15"
+  }
+}
